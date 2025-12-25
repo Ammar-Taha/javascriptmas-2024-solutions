@@ -1,0 +1,327 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: rgb(232, 208, 189);
+}
+
+main {
+  border: 3px solid rgb(223, 223, 223);
+  border-radius: 3px;
+  position: relative;
+}
+
+.background {
+  width: 360px;
+  height: 225px;
+  background-image: repeating-linear-gradient(
+    45deg,
+    green,
+    green 45px,
+    rgb(169, 169, 169) 45px,
+    rgb(169, 169, 169) 80px
+  );
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.santa-face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.red-hat {
+  width: 100px;
+  height: 40px;
+  position: absolute;
+  background-color: #f22511;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-top-left-radius: 50px;
+}
+
+.dark-red-hat {
+  width: 20px;
+  height: 30px;
+  position: absolute;
+  background-color: #830f04;
+  top: 11%;
+  right: 30.65%;
+  border-top-right-radius: 50px;
+  z-index: -1;
+}
+
+.white-ball {
+  width: 43px;
+  height: 43px;
+  position: absolute;
+  background-color: white;
+  border-radius: 50%;
+  top: 20%;
+  right: 26%;
+  z-index: -1;
+}
+
+.gray-hat {
+  width: 120px;
+  height: 30px;
+  position: absolute;
+  background-color: #d3d3d3;
+  border-radius: 8px;
+  top: 32%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.face {
+  width: 95px;
+  height: 110px;
+  position: absolute;
+  background-color: #fbd9b5;
+  border-radius: 15px;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+
+.gray-hair-left,
+.gray-hair-right {
+  width: 15px;
+  height: 20px;
+  position: absolute;
+  background-color: #f5f5f5;
+  border-radius: 30px;
+  z-index: -2;
+}
+
+.gray-hair-left {
+  top: 35%;
+  left: 34.5%;
+}
+
+.gray-hair-right {
+  top: 35%;
+  right: 34.5%;
+}
+
+.ear-left,
+.ear-right {
+  width: 18px;
+  height: 18px;
+  position: absolute;
+  background-color: #f7a655;
+  border-radius: 50%;
+  z-index: -3;
+}
+
+.ear-left {
+  top: 42%;
+  left: 33.4%;
+}
+
+.ear-right {
+  top: 42%;
+  right: 33.4%;
+}
+
+.eye-left,
+.eye-right {
+  width: 16px;
+  height: 12px;
+  position: absolute;
+  background-color: #334f4f;
+  border-radius: 50%;
+}
+
+.eye-left {
+  top: 47%;
+  left: 43%;
+}
+
+.eye-right {
+  top: 47%;
+  right: 43%;
+}
+
+.main-beard-left,
+.main-beard-right {
+  width: 25px;
+  height: 75px;
+  position: absolute;
+  background-color: #e8e8e8;
+  border-radius: 10px;
+  z-index: -2;
+}
+
+.main-beard-left {
+  top: 47%;
+  left: 35%;
+}
+
+.main-beard-right {
+  top: 47%;
+  right: 35%;
+}
+
+.dark-gray-beard-left,
+.dark-gray-beard-right {
+  width: 25px;
+  height: 32px;
+  position: absolute;
+  background-color: #e8e8e8;
+  border-radius: 15px;
+  z-index: -2;
+}
+
+.dark-gray-beard-left {
+  top: 72%;
+  left: 39.5%;
+}
+
+.dark-gray-beard-right {
+  top: 72%;
+  right: 39.5%;
+}
+
+.dark-gray-center-beard {
+  width: 35px;
+  height: 40px;
+  position: absolute;
+  background-color: #d3d3d3;
+  border-radius: 15px;
+  top: 80%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -2;
+}
+
+.light-gray-beard-outer-left,
+.light-gray-beard-outer-right {
+  width: 20px;
+  height: 28px;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 15px;
+  z-index: -3;
+}
+
+.light-gray-beard-outer-left {
+  top: 75%;
+  left: 37%;
+}
+
+.light-gray-beard-outer-right {
+  top: 75%;
+  right: 37%;
+}
+
+.light-gray-beard-inner-left,
+.light-gray-beard-inner-right {
+  width: 20px;
+  height: 28px;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 15px;
+  z-index: -4;
+}
+
+.light-gray-beard-inner-left {
+  top: 78%;
+  left: 41%;
+}
+
+.light-gray-beard-inner-right {
+  top: 78%;
+  right: 41%;
+}
+
+.light-gray-beard-center {
+  width: 35px;
+  height: 40px;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 15px;
+  top: 85%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -4;
+}
+
+.left-mustache {
+  width: 70px;
+  height: 22px;
+  position: absolute;
+  top: 58%;
+  left: 50%;
+  transform: translateX(-97%);
+  background-color: #d3d3d3;
+  border-radius: 70px 10px 70px 10px;
+}
+
+.right-mustache {
+  width: 70px;
+  height: 22px;
+  position: absolute;
+  top: 58%;
+  right: 50%;
+  transform: translateX(97%);
+  background-color: #d3d3d3;
+  border-radius: 10px 70px 10px 70px;
+}
+
+.under-mustache {
+  width: 15px;
+  height: 10px;
+  position: absolute;
+  background-color: white;
+  top: 61.5%;
+  left: 48%;
+  z-index: -1;
+}
+
+.mouth {
+  width: 40px;
+  height: 20px;
+  position: absolute;
+  background-color: black;
+  border-radius: 0 0 17px 20px;
+  top: 66%;
+  left: 49.2%;
+  transform: translate(-50%);
+  z-index: -1;
+  overflow: hidden;
+}
+
+.tongue {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  background-color: #f22511;
+  position: absolute;
+  top: 50%;
+  left: 55%;
+}

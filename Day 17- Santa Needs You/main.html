@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="format.css" />
+    <title>Santa Needs You</title>
+  </head>
+  <body>
+    <header>
+      <h1>Santa Needs You!</h1>
+      <img
+        src="santa-needs-you.png"
+        alt="A picture of santa pointing at the user."
+      />
+      <p>We're recruiting elves and helpers!</p>
+    </header>
+    <section>
+      <form class="signup-form">
+        <fieldset>
+          <legend>Looking for Elvs and Helpers</legend>
+          <div class="form-group">
+            <label for="name">Your name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="John Doe"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Your email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="johndoe@gmail.com"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <button type="submit">Apply Now</button>
+          </div>
+        </fieldset>
+      </form>
+      <p class="message" aria-live="polite">Email received! Thank you 🎅</p>
+      <h2>"Excellent pay and conditions. Plenty of travel!"</h2>
+      <p class="footer-txt">
+        We believe in equal opportunities.
+        <a href="#">For full terms and conditions click here</a>.
+      </p>
+    </section>
+    <script src="function.js"></script>
+  </body>
+</html>

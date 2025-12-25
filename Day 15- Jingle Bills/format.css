@@ -1,0 +1,102 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --green: #024f1a;
+  --main-font-color: white;
+  --body-background: #aaaa8f;
+  --cover-background: #2d6639;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: var(--body-background);
+}
+
+.cover {
+  position: relative;
+  background-color: var(--cover-background);
+  width: 35%;
+  height: 600px;
+  border: 3px solid var(--main-font-color);
+  overflow: hidden;
+  z-index: -2;
+}
+
+h1 {
+  text-align: right;
+  margin-top: 0.6em;
+  margin-right: 0.3em;
+  font-size: 4rem;
+  color: var(--main-font-color);
+}
+
+h1 span {
+  font-size: 2.3rem;
+}
+
+h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  color: rgb(229, 234, 247);
+  font-size: 1rem;
+  text-align: center;
+  line-height: 2em;
+  margin-left: 8.5em;
+  margin-bottom: 1em;
+  letter-spacing: 0.1em;
+}
+
+.rule {
+  display: block;
+  width: 38%;
+  height: 0.15em;
+  background-color: var(--green);
+  margin: 0 12.8em;
+}
+
+.rule.upper {
+  margin-top: 2.5em;
+  margin-bottom: 1em;
+}
+
+.santa {
+  background-color: rgb(238, 238, 238);
+  opacity: 0.8;
+  margin-top: 5em;
+  text-align: center;
+  padding: 1.8em;
+}
+
+.santa p:first-child {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 0.35em;
+}
+
+.santa p:nth-child(2) {
+  font-size: 1.1rem;
+  line-height: 1.6em;
+}
+
+.santa p:nth-child(2) span {
+  font-style: italic;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+img {
+  width: 300px;
+  position: absolute;
+  top: 1%;
+  left: -23%;
+  z-index: -1;
+}

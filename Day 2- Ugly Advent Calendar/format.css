@@ -1,0 +1,84 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --head-font: "Comic Sans MS", "Comic Sans", cursive;
+  --body-background: #ffe4e1;
+  --main-color: #f4c2c2;
+  --header-two-color: #722f37;
+  --header-four-color: #3d2b1f;
+  --cal-box-color: #65000b;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: var(--body-background);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120vh;
+}
+
+main {
+  min-width: 50%;
+}
+
+h2 {
+  margin: 0 0 0.6em;
+  color: var(--header-two-color);
+  font-size: 2rem;
+  font-family: var(--head-font);
+}
+
+h4 {
+  font-family: var(--head-font);
+  font-size: 1.05rem;
+  color: var(--header-four-color);
+  margin-bottom: 1.1em;
+}
+
+ol {
+  list-style: none;
+}
+
+.calendar-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 25px;
+  background-color: var(--main-color);
+  border-radius: 20px;
+}
+
+.calendar-box {
+  background-color: var(--cal-box-color);
+  color: aliceblue;
+  font-size: 1rem;
+  padding: 12px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.calendar-box i {
+  margin-top: 0.7em;
+  color: var(--main-color);
+}
+
+.calendar-box p:first-child {
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 0 0 1.8px var(--main-color);
+}
+
+.calendar-box p:nth-of-type(2) {
+  color: var(--main-color);
+}
